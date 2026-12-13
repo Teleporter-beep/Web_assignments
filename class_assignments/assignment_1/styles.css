@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;   background-image: url("fluid-art-blue-3840x2160-28552.jpg");
+
+}
+
+.container {
+  width: 320px;
+  margin: 80px auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  opacity: 0.8;
+  height:500px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+  height:50px;
+}
+
+input:hover {
+    border-color: blue;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 18px;
+  background-color: #ffeea9;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+button:hover {
+  transform: scale(1.05);
+}
+
+p {
+  text-align: center;
+  font-size: 14px;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.login-button {
+    color: rgb(45, 45, 45);
+}
+
+.create{
+    margin-top: 50px;
+}
+
+.top {
+    font-weight: bold;
+    
+}
