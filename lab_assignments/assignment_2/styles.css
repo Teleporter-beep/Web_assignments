@@ -1,0 +1,204 @@
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: roboto, arial;
+    line-height: 1.6;
+    background-color: #f5f3ce;
+    color: #222222;
+    background-image: url(images/squiggles_and_doodles_background.jpg);
+    background-size: cover;
+    background-blend-mode: lighten;
+}
+
+.name-container {
+    border-bottom: 3px solid #F6E9DA;;
+}
+
+.name-text {
+    font-family: "Cedarville Cursive", cursive;
+}
+
+.abc{
+    margin-top:20px;
+    letter-spacing: 3px;
+}
+
+h1,h2,h3{
+    color: #775a49;
+}
+
+
+h1 {
+    font-size: 36px;
+    margin: 0 0 10px 0;
+}
+
+
+
+h2 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+/* Header and nav */
+header {
+    background-color: #9e79639f;
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+header h1 {
+    color: white;
+}
+
+header p {
+    margin: 0 0 20px 0;
+}
+
+.nav-card {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav-card a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+.nav-card a:hover {
+    background-color: rgba(255, 255, 255, 0.192);
+}
+
+/* Main section */
+main {
+    max-width: 700px;
+    margin: 0 auto;
+    
+    padding: 20px;
+}
+
+.card{
+    background-color: rgba(128, 128, 128, 0.169);
+    border: 1px solid #d0d7e2;
+    border-radius: 30px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.55);
+}
+
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+
+/*Flexbox layout*/
+.interests-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.interests-box {
+    flex: 1 1 250px;
+}
+
+/*Table*/
+.edu-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.edu-table th,
+.edu-table td {
+    border: 1px solid #c5cdd9;
+    padding: 10px;
+
+    text-align: left;
+}
+
+.edu-table th {
+    background-color: #9e7963e6;
+    color: white;
+}
+
+/*Form*/
+.field {
+    margin-top: 16px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 4px;
+}
+
+.form-field {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #b0b8c5;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-field:focus {
+    outline: none;
+    border-color: #1f3a63;
+    background-color: #f3f7fc;
+}
+
+fieldset {
+    border: 1px solid #b0b8c5;
+    border-radius: 5px;
+    padding: 10px 14px;
+    margin: 0;
+}
+
+fieldset label {
+    margin-right: 14px;
+}
+
+.send-btn {
+    margin-top: 20px;
+    padding: 10px 24px;
+    background-color:#9e7963;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    background-color:  #9e79639f;
+}
+
+/*...Footer....*/
+footer {
+    background-color: #d9e0f0;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+
+
+
+footer p {
+    margin: 0;
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My introduction</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+    <header>
+        <div class="name-container"><h1 class="name-text">Agraj Bhattarai</h1>    </div>
+        <p class="abc">Computer Engineering student at Advanced College of Engineering and management</p>
+        <nav class="nav-card">
+            <a href="#about"><strong>ABOUT</strong></a>
+            <a href="#education"><strong>EDUCATION</strong></a>
+            <a href="#interests"><strong>INTERESTS</strong></a>
+            <a href="#contact"><strong>CONTACT</strong></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>About Me</h2>
+            <img class="profile-img" src="./images/contact-icon-illustration-isolated_23-2151903337.avif" alt="Contact icon">
+            <p>I enjoy programming and formulating logical ideas in a code. I play video games during free time.</p>
+            <p>Here is the best website for beginners to look out for new ideas to write codes: <a href="https://www.w3schools.com/" target="_blank">W3Schools</a></p>
+        </section>
+
+        <section class="card">
+            <h2>Education</h2>
+            <table class="edu-table">
+                <tr>
+                    <th>Level</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>Bachelor</td>
+                    <td>ACEM</td>
+                    <td>2023-present</td>
+                </tr>
+                <tr>
+                    <td>+2</td>
+                    <td>High School</td>
+                    <td>2021-23</td>
+                </tr>
+                <tr>
+                    <td>SEE</td>
+                    <td>Secondary School</td>
+                    <td>2021</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Interests and goals</h2>
+            <div class="interests-wrap">
+                <div class="interests-box">
+                    <h3>My hobbies</h3>
+                    <ul>
+                        <li>Watching movies</li>
+                        <li>Programming</li>
+                        <li>Playing video games</li>
+                        <li>Playing football</li>
+                    </ul>
+                </div>
+                <div class="interests-box">
+                    <h3>My goals this semester</h3>
+                    <ol>
+                        <li>Mastering front end development</li>
+                        <li>Becoming familiar with AI and modern trends</li>
+                        <li>Getting good grades</li>
+                        <li>Learning JS</li>
+                    </ol>
+                </div>
+            </div>
+
+
+        </section>
+
+        <section class="card">
+            <h2>Contact Me</h2>
+            <div class="field">
+                <label for="full-name">Full name:</label>
+                <input class="form-field" id="full-name" type="text">
+        </div>
+
+            <div class="field">
+                <label for="email">Email:</label>
+                <input class="form-field" id="email" type="email">
+            </div>
+
+            <div class="field">
+                <label for="phone">Phone(10 digits):</label>
+                <input class="form-field" id="phone" type="tel">
+            </div>
+
+            <form class="field">
+                <fieldset>
+                    <legend>Gender</legend>
+                    <label><input type="radio" name="q1" value="a">Male</label>
+                    <label><input type="radio" name="q1" value="b">Female</label>
+                    <label><input type="radio" name="q1" value="c">Others</label>
+                </fieldset>
+            </form>
+
+            <div class="field">
+                <label for="program">Program:</label>
+                <select class="form-field" name="program" id="program">
+                    <option value="null">--Select--</option>
+                    <option value="BBA">BBA</option>
+                    <option value="BE">BE</option>
+                    <option value="BCA">BCA</option>
+                    <option value="MBA">MBA</option>
+                </select>
+            </div>
+
+            <form class="field">
+                <fieldset>
+                    <legend>Interests</legend>
+                    <label><input type="checkbox" value="a">Web development</label>
+                    <label><input type="checkbox" value="b">AI</label>
+                    <label><input type="checkbox" value="c">Networks</label>
+                </fieldset>
+            </form>
+
+            <div class="field">
+                <label for="message">Message:</label>
+                <textarea class="form-field" id="message" name="message" rows="4"></textarea>
+            </div>
+
+            <button class="send-btn" type="submit">Send</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Agraj Bhattarai | <a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>
