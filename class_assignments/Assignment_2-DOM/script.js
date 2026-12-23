@@ -1,7 +1,8 @@
-var redBox = document.getElementById("redBox");
-var greenBox = document.getElementById("greenBox");
-var yellowBox = document.getElementById("yellowBox");
-var blueBox = document.getElementById("blueBox");
+var redBox=document.getElementById("redBox");
+var greenBox=document.getElementById("greenBox");
+var yellowBox=document.getElementById("yellowBox");
+var blueBox=document.getElementById("blueBox");
+var blurLayer=document.getElementById("blurLayer");
 
 redBox.addEventListener("click",function (){
   if (redBox.style.backgroundColor==="red"){
@@ -49,10 +50,12 @@ var loginBox=document.getElementById("loginBox");
 
 
 loginButton.addEventListener("click",function(){
-  loginBox.style.display="block"; 
+  loginBox.style.display="block";
+  blurLayer.style.display = "block";
 });
 
 
 closeButton.addEventListener("click",function(){
   loginBox.style.display="none";
+  blurLayer.style.display = "none";
 });
